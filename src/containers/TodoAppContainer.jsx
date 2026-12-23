@@ -1,7 +1,7 @@
 // src/containers/TodoAppContainer.jsx
 import React, { useState } from 'react';
 import { TodoContext } from '../contexts/TodoContext';
-import TodoList from '../Todolist';
+import TodoList from '../TodoList';
 import TodoForm from '../TodoForm';
 
 function TodoAppContainer() {
