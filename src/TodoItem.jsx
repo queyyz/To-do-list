@@ -34,7 +34,7 @@ function TodoItem({ todo }) {
         )}
       <div>
         {isEditing ? (
-            <button onClick={handleSave} className='seve-btn'>บันทึก</button>
+            <button onClick={handleSave} className='save-btn'>บันทึก</button>
         ) : (
             <button onClick={() => setIsEditing(true)} className='edit-btn'>แก้ไข</button>
         )}
